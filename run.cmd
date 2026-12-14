@@ -1,33 +1,24 @@
 @echo off
-setlocal
-cd /d "%~dp0"
+setlocal DisableDelayedExpansion
+cd /d "%~dp0" || exit /b 1
 chcp 65001 >nul
-set "JDKBIN="
-if defined JAVA_HOME call :probe "%JAVA_HOME%\bin"
-for /f "delims=" %%F in ('where javac.exe 2^>nul') do call :probe "%%~dpF."
-for %%R in ("%USERPROFILE%\.jdks" "%ProgramFiles%\Java" "%ProgramFiles%\Eclipse Adoptium" "%ProgramFiles%\Microsoft" "%ProgramFiles%\Amazon Corretto" "%ProgramFiles%\BellSoft" "%ProgramFiles%\Zulu") do (
-    for /d %%D in ("%%~R\*") do call :probe "%%~fD\bin"
-)
-if not defined JDKBIN (
-    echo JDK 21+ not found. Set JAVA_HOME to the JDK folder and retry.
-    exit /b 1
-)
-echo Using "%JDKBIN%"
-if not exist out mkdir out
-"%JDKBIN%\javac.exe" --release 21 -encoding UTF-8 -d out src\main\java\uis\*.java src\test\java\uis\*.java || exit /b 1
-echo Build OK
-"%JDKBIN%\java.exe" -cp out uis.Checks || exit /b 1
-"%JDKBIN%\java.exe" -cp out uis.Main
+powershell.exe -NoProfile -Command ^
+  "$bins = @();" ^
+  "if ($env:JAVA_HOME) { $bins += Join-Path ($env:JAVA_HOME.Trim([char]34)) 'bin' };" ^
+  "$bins += @(Get-Command javac.exe -All -ErrorAction SilentlyContinue | ForEach-Object { $_.DirectoryName });" ^
+  "$roots = @((Join-Path $env:USERPROFILE '.jdks'));" ^
+  "foreach ($vendor in 'Java','Eclipse Adoptium','Microsoft','Amazon Corretto','BellSoft','Zulu') { $roots += Join-Path $env:ProgramFiles $vendor };" ^
+  "$bins += @(Get-ChildItem -LiteralPath $roots -Directory -ErrorAction SilentlyContinue | ForEach-Object { Join-Path $_.FullName 'bin' });" ^
+  "foreach ($bin in ($bins | Select-Object -Unique)) {" ^
+  "  $compiler = Join-Path $bin 'javac.exe'; $runtime = Join-Path $bin 'java.exe';" ^
+  "  if (!(Test-Path -LiteralPath $compiler) -or !(Test-Path -LiteralPath $runtime)) { continue };" ^
+  "  $version = (& $compiler -version 2>&1 | Out-String);" ^
+  "  if ($version -notmatch 'javac\s+(\d+)') { continue }; if ([int]$Matches[1] -lt 21) { continue };" ^
+  "  Write-Host 'Using' $compiler ($version.Trim());" ^
+  "  $sources = @(Get-ChildItem -Path 'src/main/java/uis/*.java','src/test/java/uis/*.java' | ForEach-Object { $_.FullName });" ^
+  "  & $compiler -source 21 -target 21 -encoding UTF-8 -d out @sources; if ($LASTEXITCODE -ne 0) { exit 1 };" ^
+  "  Write-Host 'Build OK';" ^
+  "  & $runtime -cp out uis.Checks; if ($LASTEXITCODE -ne 0) { exit 1 };" ^
+  "  & $runtime -cp out uis.Main; exit $LASTEXITCODE" ^
+  "}; Write-Host 'JDK 21+ not found. Set JAVA_HOME to the JDK folder.'; exit 1"
 exit /b %errorlevel%
-
-:probe
-if defined JDKBIN exit /b 0
-if not exist "%~1\javac.exe" exit /b 0
-if not exist "%~1\java.exe" exit /b 0
-set "PATH_SAVED=%PATH%"
-set "PATH=%~1;%PATH%"
-for /f "tokens=2 delims= ." %%V in ('javac.exe -version 2^>^&1') do (
-    if %%V GEQ 21 set "JDKBIN=%~1"
-)
-set "PATH=%PATH_SAVED%"
-exit /b 0
