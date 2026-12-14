@@ -1,0 +1,14 @@
+@startuml
+left to right direction
+actor "Оператор университета" as user
+rectangle "Университетская информационная система" {
+  usecase "UC1. Просмотреть сводку\nуниверситета" as summary
+  usecase "UC2. Зарегистрировать участие\nв научном проекте" as project
+  usecase "UC3. Назначить преподавателя\nна курс" as teach
+  usecase "UC4. Прикрепить научного\nсотрудника к кафедре" as attach
+}
+user -- summary
+user -- project
+user -- teach
+user -- attach
+@enduml

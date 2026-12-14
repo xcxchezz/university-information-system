@@ -1,0 +1,20 @@
+@startuml
+title UC2. Регистрация участия — успешный сценарий
+actor "Оператор" as op
+participant "Main" as m
+participant "u : University" as u
+participant "project : Project" as p
+op -> m : 3, Атлас, 12
+m -> u : registerParticipation(3, "Атлас", 12)
+u -> u : researcher(3)
+note over u : Проект найден по названию
+u -> p : add(scientist, 12)
+note over p : Участие отсутствует
+create participant "item : Participation" as i
+p -> i : Participation(scientist, 12)
+i --> p : item
+note over p : Запись добавлена в participants
+p --> u : возврат
+u --> m : возврат
+m --> op : Готово
+@enduml

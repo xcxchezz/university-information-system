@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="810" viewBox="0 0 1000 810"><title>UC3   Назначение курса и повторное обращение</title><defs><marker id="arr" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#15344b"/></marker><marker id="tri" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M1 1L12 6L1 11Z" stroke="#15344b" fill="white"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="32" y="38" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#15344b" text-anchor="start">UC3   Назначение курса и повторное обращение</text>
+<circle cx="85" cy="71" r="10" stroke="#15344b" stroke-width="2" fill="white"/>
+<path d="M85 81v27m-20 -17h40m-35 39l15 -22l15 22" fill="none" stroke="#15344b" stroke-width="1.5"/>
+<text x="85" y="153" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#15344b" text-anchor="middle">Оператор</text>
+<path d="M85 165V785" fill="none" stroke="#15344b" stroke-width="1.5" stroke-dasharray="6 5"/>
+<rect x="200" y="78" width="180" height="44" rx="0" fill="#e7f2fa" stroke="#15344b" stroke-width="1.5"/>
+<text x="290" y="105" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#15344b" text-anchor="middle">Main</text>
+<path d="M290 122V785" fill="none" stroke="#15344b" stroke-width="1.5" stroke-dasharray="6 5"/>
+<rect x="530" y="78" width="180" height="44" rx="0" fill="#e7f2fa" stroke="#15344b" stroke-width="1.5"/>
+<text x="620" y="105" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#15344b" text-anchor="middle">u : University</text>
+<path d="M620 122V785" fill="none" stroke="#15344b" stroke-width="1.5" stroke-dasharray="6 5"/>
+<rect x="795" y="78" width="180" height="44" rx="0" fill="#e7f2fa" stroke="#15344b" stroke-width="1.5"/>
+<text x="885" y="105" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#15344b" text-anchor="middle">lecturer : Lecturer</text>
+<path d="M885 122V785" fill="none" stroke="#15344b" stroke-width="1.5" stroke-dasharray="6 5"/>
+<path d="M85 195H290" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="187.5" y="185" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="middle">1, 102</text>
+<path d="M290 249H620" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="455.0" y="239" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="middle">assignCourse(1, 102)</text>
+<path d="M620 281h60v30h-60" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="694" y="300" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="start">researcher(1)</text>
+<rect x="489" y="332" width="262" height="35" rx="4" fill="#fff5d9" stroke="#ab7920" stroke-width="1.5"/>
+<text x="620" y="355" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="middle">Преподаватель и курс найдены</text>
+<path d="M620 405H885" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="752.5" y="395" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="middle">teach(course)</text>
+<rect x="30" y="430" width="940" height="350" rx="0" fill="none" stroke="#15344b" stroke-width="1.5"/>
+<rect x="30" y="430" width="60" height="32" rx="0" fill="#e7f2fa" stroke="#15344b" stroke-width="1.5"/>
+<text x="60" y="452" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#15344b" text-anchor="middle">alt</text>
+<text x="110" y="452" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#086957" text-anchor="start">[Курс ещё не назначен]</text>
+<path d="M30 608H970" fill="none" stroke="#15344b" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="110" y="636" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#9a4227" text-anchor="start">[Курс уже назначен]</text>
+<path d="M885 505H620" fill="none" stroke="#15344b" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+<text x="752.5" y="495" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#086957" text-anchor="middle">возврат</text>
+<path d="M885 675H620" fill="none" stroke="#15344b" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+<text x="752.5" y="665" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#086957" text-anchor="middle">IllegalArgumentException</text>
+<path d="M620 548H290" fill="none" stroke="#15344b" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+<text x="455.0" y="538" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#086957" text-anchor="middle">возврат</text>
+<path d="M620 718H290" fill="none" stroke="#15344b" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+<text x="455.0" y="708" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#086957" text-anchor="middle">IllegalArgumentException</text>
+<path d="M290 591H85" fill="none" stroke="#15344b" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+<text x="187.5" y="581" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#086957" text-anchor="middle">Готово</text>
+<path d="M290 761H85" fill="none" stroke="#15344b" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+<text x="187.5" y="751" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#086957" text-anchor="middle">Курс уже назначен</text>
+</svg>

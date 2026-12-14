@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="375" viewBox="0 0 980 375"><title>UC2   Участие сотрудника в проекте</title><defs><marker id="arr" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#15344b"/></marker><marker id="tri" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M1 1L12 6L1 11Z" stroke="#15344b" fill="white"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="32" y="38" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#15344b" text-anchor="start">UC2   Участие сотрудника в проекте</text>
+<circle cx="45" cy="215" r="10" stroke="#15344b" stroke-width="2" fill="#15344b"/>
+<path d="M55 215H108" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="108" y="194" width="254" height="42" rx="14" fill="#e7f2fa" stroke="#15344b" stroke-width="1.5"/>
+<text x="235" y="220" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#15344b" text-anchor="middle">Участие отсутствует</text>
+<rect x="645" y="194" width="280" height="42" rx="14" fill="#e0f5ed" stroke="#15344b" stroke-width="1.5"/>
+<text x="785" y="220" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#15344b" text-anchor="middle">Участие зарегистрировано</text>
+<path d="M362 215H645" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="504" y="183" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#15344b" text-anchor="middle">add(researcher, hours)</text>
+<text x="504" y="204" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#086957" text-anchor="middle">[hours &gt; 0] / создать Participation</text>
+<path d="M180 194V125h110V194" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="235" y="90" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#15344b" text-anchor="middle">add(researcher, hours)</text>
+<text x="235" y="112" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#9a4227" text-anchor="middle">[hours ≤ 0] / отказ</text>
+<path d="M730 194V125h110V194" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="785" y="90" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#15344b" text-anchor="middle">add(researcher, hours)</text>
+<text x="785" y="112" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#9a4227" text-anchor="middle">[повторная регистрация] / отказ</text>
+<text x="490" y="313" font-family="Arial, sans-serif" font-size="17" font-weight="600" fill="#15344b" text-anchor="middle">Состояние одной пары «сотрудник — проект» в пределах сеанса</text>
+</svg>
