@@ -16,7 +16,7 @@ powershell.exe -NoProfile -Command ^
   "  if ($version -notmatch 'javac\s+(\d+)') { continue }; if ([int]$Matches[1] -lt 21) { continue };" ^
   "  Write-Host 'Using' $compiler ($version.Trim());" ^
   "  $sources = @(Get-ChildItem -Path 'src/main/java/uis/*.java','src/test/java/uis/*.java' | ForEach-Object { $_.FullName });" ^
-  "  & $compiler -source 21 -target 21 -encoding UTF-8 -d out @sources; if ($LASTEXITCODE -ne 0) { exit 1 };" ^
+  "  & $compiler --release 21 -encoding UTF-8 -d out @sources; if ($LASTEXITCODE -ne 0) { exit 1 };" ^
   "  Write-Host 'Build OK';" ^
   "  & $runtime -cp out uis.Checks; if ($LASTEXITCODE -ne 0) { exit 1 };" ^
   "  & $runtime -cp out uis.Main; exit $LASTEXITCODE" ^
