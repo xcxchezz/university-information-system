@@ -1,0 +1,9 @@
+@startuml
+title UC2. Регистрация участия для пары «сотрудник — проект» в текущем сеансе
+[*] --> Absent
+state "Участие отсутствует" as Absent
+state "Участие зарегистрировано" as Recorded
+Absent --> Recorded : add(researcher, hours) [hours > 0] / создать Participation
+Absent --> Absent : add(researcher, hours) [hours <= 0] / отказ
+Recorded --> Recorded : add(researcher, hours) / отказ при повторе
+@enduml

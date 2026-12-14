@@ -1,0 +1,65 @@
+@startuml
+class University {
+  - faculties: List<Faculty>
+  - employees: List<Employee>
+  - projects: List<Project>
+  - courses: List<Course>
+  + registerParticipation(int employeeId, String projectName, int hours): void
+  + assignCourse(int employeeId, int courseId): void
+  + attach(int employeeId, String institute): void
+}
+class Faculty {
+  - name: String
+  - dean: Employee
+  - institutes: List<Institute>
+}
+class Institute {
+  - name: String
+  - address: String
+}
+abstract class Employee {
+  - ssNo: int
+  - name: String
+  - email: String
+}
+class AdministrativeEmployee {
+}
+class ResearchAssociate {
+  - fieldOfStudy: String
+  - institutes: List<Institute>
+  + join(Institute institute): void
+}
+class Lecturer {
+  - courses: List<Course>
+  + teach(Course course): void
+}
+class Project {
+  - name: String
+  - start: LocalDate
+  - end: LocalDate
+  - participants: List<Participation>
+  + add(ResearchAssociate researcher, int hours): void
+}
+class Participation {
+  - researcher: ResearchAssociate
+  - hours: int
+}
+class Course {
+  - id: int
+  - name: String
+  - weeklyDuration: double
+}
+University "1" *-- "1..*" Faculty
+University "1" o-- "1..*" Employee
+Faculty "1" *-- "1..*" Institute
+Faculty "0..1" --> "1" Employee : dean
+Employee <|-- AdministrativeEmployee
+Employee <|-- ResearchAssociate
+ResearchAssociate <|-- Lecturer
+Institute "1..*" o-- "1..*" ResearchAssociate
+Lecturer "1..*" -- "1..*" Course
+Project "1" *-- "1..*" Participation
+Participation "0..*" --> "1" ResearchAssociate
+University --> "*" Project
+University --> "*" Course
+@enduml

@@ -1,0 +1,11 @@
+plugins { id 'application' }
+java { toolchain { languageVersion = JavaLanguageVersion.of(21) } }
+application { mainClass = 'uis.Main' }
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+run { standardInput = System.in }
+tasks.register('checks', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'uis.Checks'
+}
+check.dependsOn checks

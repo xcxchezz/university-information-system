@@ -1,0 +1,84 @@
+@startuml
+skinparam classAttributeIconSize 0
+class AdministrativeEmployee {
+  + AdministrativeEmployee(int, String, String)
+}
+class Course {
+  ~ final int id
+  ~ final String name
+  ~ final double weeklyDuration
+  + Course(int, String, double)
+}
+abstract class Employee {
+  ~ final int ssNo
+  ~ final String name
+  ~ final String email
+  + Employee(int, String, String)
+}
+class Faculty {
+  ~ final String name
+  ~ final Employee dean
+  ~ final List<Institute> institutes
+  + Faculty(String, Employee)
+}
+class Institute {
+  ~ final String name
+  ~ final String address
+  + Institute(String, String)
+}
+class Lecturer {
+  ~ final List<Course> courses
+  + Lecturer(int, String, String, String, Institute)
+  + void teach(Course)
+}
+class Main {
+  + Main()
+  - {static} String ask(Scanner, String)
+  + {static} void main(String[])
+}
+class Participation {
+  ~ final ResearchAssociate researcher
+  ~ final int hours
+  + Participation(ResearchAssociate, int)
+}
+class Project {
+  ~ final String name
+  ~ final LocalDate start
+  ~ final LocalDate end
+  ~ final List<Participation> participants
+  + Project(String, LocalDate, LocalDate)
+  + void add(ResearchAssociate, int)
+}
+class ResearchAssociate {
+  ~ final String fieldOfStudy
+  ~ final List<Institute> institutes
+  + ResearchAssociate(int, String, String, String, Institute)
+  + void join(Institute)
+}
+class University {
+  ~ final List<Faculty> faculties
+  ~ final List<Employee> employees
+  ~ final List<Project> projects
+  ~ final List<Course> courses
+  + University()
+  - ResearchAssociate researcher(int)
+  + void registerParticipation(int, String, int)
+  + void assignCourse(int, int)
+  + void attach(int, String)
+  + void show()
+  + {static} University demo()
+}
+Employee <|-- AdministrativeEmployee
+Faculty --> Employee : dean
+Faculty --> "*" Institute : institutes
+ResearchAssociate <|-- Lecturer
+Lecturer --> "*" Course : courses
+Participation --> ResearchAssociate : researcher
+Project --> "*" Participation : participants
+Employee <|-- ResearchAssociate
+ResearchAssociate --> "*" Institute : institutes
+University --> "*" Faculty : faculties
+University --> "*" Employee : employees
+University --> "*" Project : projects
+University --> "*" Course : courses
+@enduml
