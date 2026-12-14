@@ -19,6 +19,7 @@ powershell.exe -NoProfile -Command ^
   "  & $compiler --release 21 -encoding UTF-8 -d out @sources; if ($LASTEXITCODE -ne 0) { exit 1 };" ^
   "  Write-Host 'Build OK';" ^
   "  & $runtime -cp out uis.Checks; if ($LASTEXITCODE -ne 0) { exit 1 };" ^
+  "  & $runtime -cp out uis.ConsoleChecks; if ($LASTEXITCODE -ne 0) { exit 1 };" ^
   "  & $runtime -cp out uis.Main; exit $LASTEXITCODE" ^
   "}; Write-Host 'JDK 21+ not found. Set JAVA_HOME to the JDK folder.'; exit 1"
 exit /b %errorlevel%

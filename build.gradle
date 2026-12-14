@@ -9,3 +9,10 @@ tasks.register('checks', JavaExec) {
     mainClass = 'uis.Checks'
 }
 check.dependsOn checks
+tasks.register('consoleChecks', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'uis.ConsoleChecks'
+    systemProperty 'file.encoding', 'UTF-8'
+}
+check.dependsOn consoleChecks

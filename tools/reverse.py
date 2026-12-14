@@ -3,7 +3,7 @@ from pathlib import Path
 import subprocess, re, sys
 root = Path(__file__).resolve().parents[1]
 folder = Path(sys.argv[1]) if len(sys.argv)>1 else root / 'out'
-names = sorted(f.stem for f in (folder/'uis').glob('*.class') if f.stem != 'Checks')
+names = sorted(f.stem for f in (folder/'uis').glob('*.class') if f.stem not in {'Checks', 'ConsoleChecks'})
 assert names, 'Compile first'
 data = subprocess.check_output(['java','-m','jdk.jdeps/com.sun.tools.javap.Main','-private','-classpath',str(folder), *['uis.'+n for n in names]],text=True)
 lines = ['@startuml','skinparam classAttributeIconSize 0']
