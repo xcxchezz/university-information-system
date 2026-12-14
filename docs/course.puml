@@ -1,23 +1,21 @@
 @startuml
-title UC3. Назначение преподавателя на курс
-actor Оператор
-participant Main
+title UC3. Назначение курса — первое и повторное обращение
+actor "Оператор" as op
+participant "Main" as m
 participant "u : University" as u
 participant "lecturer : Lecturer" as l
-Оператор -> Main : Код сотрудника и ID курса
-Main -> u : assignCourse(employeeId, courseId)
-u -> u : researcher(employeeId)
-alt Нет преподавателя или курса
-  u --> Main : IllegalArgumentException
-else Преподаватель и курс найдены
-  u -> l : teach(course)
-  alt Курс уже назначен
-    l --> u : IllegalArgumentException
-    u --> Main : IllegalArgumentException
-  else Новое назначение
-    l --> u : Готово
-    u --> Main : Готово
-  end
+op -> m : 1, 102
+m -> u : assignCourse(1, 102)
+u -> u : researcher(1)
+note over u : Преподаватель и курс найдены
+u -> l : teach(course)
+alt Курс ещё не назначен
+  l --> u : возврат
+  u --> m : возврат
+  m --> op : Готово
+else Курс уже назначен
+  l --> u : IllegalArgumentException
+  u --> m : IllegalArgumentException
+  m --> op : Курс уже назначен
 end
-Main --> Оператор : Результат
 @enduml

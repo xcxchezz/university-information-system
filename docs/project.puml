@@ -1,33 +1,20 @@
 @startuml
-title UC2. Регистрация участия в проекте
-actor Оператор
+title UC2. Регистрация участия — успешный сценарий
+actor "Оператор" as op
 participant "Main" as m
 participant "u : University" as u
 participant "project : Project" as p
-Оператор -> m : Код, название проекта, часы
-m -> u : registerParticipation(employeeId, projectName, hours)
-u -> u : researcher(employeeId)
-alt Сотрудник или проект не найден
-  u --> m : IllegalArgumentException
-else Данные найдены
-  u -> p : add(scientist, hours)
-  alt Участие уже существует
-    p --> u : IllegalArgumentException
-    u --> m : IllegalArgumentException
-  else Новое участие
-    create participant "item : Participation" as i
-    p -> i : Participation(researcher, hours)
-    alt hours <= 0
-      i --> p : IllegalArgumentException
-      p --> u : IllegalArgumentException
-      u --> m : IllegalArgumentException
-    else hours > 0
-      i --> p : item
-      note right of p : Добавить item в participants
-      p --> u : Готово
-      u --> m : Готово
-    end
-  end
-end
-m --> Оператор : Результат
+op -> m : 3, Атлас, 12
+m -> u : registerParticipation(3, "Атлас", 12)
+u -> u : researcher(3)
+note over u : Проект найден по названию
+u -> p : add(scientist, 12)
+note over p : Участие отсутствует
+create participant "item : Participation" as i
+p -> i : Participation(scientist, 12)
+i --> p : item
+note over p : Запись добавлена в participants
+p --> u : возврат
+u --> m : возврат
+m --> op : Готово
 @enduml
