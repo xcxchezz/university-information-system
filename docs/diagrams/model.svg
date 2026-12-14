@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1035" viewBox="0 0 1500 1035"><title>Предметная модель   /   10 классов</title><defs><marker id="arr" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#15344b"/></marker><marker id="tri" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M1 1L12 6L1 11Z" stroke="#15344b" fill="white"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="32" y="38" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#15344b" text-anchor="start">Предметная модель   /   10 классов</text>
+<path d="M720 258V386" fill="none" stroke="#15344b" stroke-width="1.5"/>
+<path d="M0 0L13 -7L26 0L13 7Z" transform="translate(720,258) rotate(90)" stroke="#15344b" fill="white"/>
+<text x="697" y="371" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#086957" text-anchor="middle">1..*</text>
+<path d="M1000 152H1250V386" fill="none" stroke="#15344b" stroke-width="1.5"/>
+<path d="M0 0L13 -7L26 0L13 7Z" transform="translate(1000,152) rotate(0)" stroke="#15344b" fill="#15344b"/>
+<text x="1227" y="371" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#086957" text-anchor="middle">1..*</text>
+<path d="M1250 510V630" fill="none" stroke="#15344b" stroke-width="1.5"/>
+<path d="M0 0L13 -7L26 0L13 7Z" transform="translate(1250,510) rotate(90)" stroke="#15344b" fill="#15344b"/>
+<text x="1227" y="615" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#086957" text-anchor="middle">1..*</text>
+<text x="1038" y="142" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#086957" text-anchor="middle">1</text>
+<text x="701" y="306" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#086957" text-anchor="middle">1</text>
+<text x="1234" y="558" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#086957" text-anchor="middle">1</text>
+<path d="M1110 440H881" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="1079" y="430" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#086957" text-anchor="middle">0..1</text>
+<text x="900" y="430" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#086957" text-anchor="middle">1</text>
+<text x="985" y="464" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#15344b" text-anchor="middle">dean</text>
+<path d="M540 440H559" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#tri)"/>
+<path d="M720 630V510" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#tri)"/>
+<path d="M720 870V752" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#tri)"/>
+<path d="M1110 684H930" fill="none" stroke="#15344b" stroke-width="1.5"/>
+<path d="M0 0L13 -7L26 0L13 7Z" transform="translate(1110,684) rotate(180)" stroke="#15344b" fill="white"/>
+<text x="955" y="672" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#086957" text-anchor="middle">1..*</text>
+<text x="1055" y="672" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#086957" text-anchor="middle">1..*</text>
+<path d="M510 914H440" fill="none" stroke="#15344b" stroke-width="1.5"/>
+<text x="491" y="898" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#086957" text-anchor="middle">1..*</text>
+<text x="456" y="898" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#086957" text-anchor="middle">1..*</text>
+<path d="M440 685H510" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="463" y="674" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#086957" text-anchor="middle">0..*</text>
+<text x="495" y="674" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#086957" text-anchor="middle">1</text>
+<path d="M145 240V262H32V585H145V630" fill="none" stroke="#15344b" stroke-width="1.5"/>
+<path d="M0 0L13 -7L26 0L13 7Z" transform="translate(145,240) rotate(90)" stroke="#15344b" fill="#15344b"/>
+<text x="122" y="615" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#086957" text-anchor="middle">1..*</text>
+<text x="113" y="254" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#086957" text-anchor="middle">1</text>
+<path d="M460 152H440" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="451" y="140" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#086957" text-anchor="middle">*</text>
+<path d="M520 258V305H283V540H53V914H80" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="63" y="900" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#086957" text-anchor="middle">*</text>
+<rect x="460" y="64" width="540" height="194" rx="0" fill="white" stroke="#15344b" stroke-width="1.5"/>
+<rect x="460" y="64" width="540" height="36" rx="0" fill="#e0f5ed" stroke="#15344b" stroke-width="1.5"/>
+<text x="730.0" y="88" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#15344b" text-anchor="middle">University</text>
+<text x="472" y="121" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="start">- faculties: List&lt;Faculty&gt;</text>
+<text x="472" y="140" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="start">- employees: List&lt;Employee&gt;</text>
+<text x="472" y="159" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="start">- projects: List&lt;Project&gt;</text>
+<text x="472" y="178" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="start">- courses: List&lt;Course&gt;</text>
+<path d="M460 184h540" fill="none" stroke="#15344b" stroke-width="1.5"/>
+<text x="472" y="203" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="start">+ registerParticipation(int employeeId, String projectName, int hours): void</text>
+<text x="472" y="222" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="start">+ assignCourse(int employeeId, int courseId): void</text>
+<text x="472" y="241" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="start">+ attach(int employeeId, String institute): void</text>
+<rect x="1110" y="386" width="320" height="124" rx="0" fill="white" stroke="#15344b" stroke-width="1.5"/>
+<rect x="1110" y="386" width="320" height="36" rx="0" fill="#e7f2fa" stroke="#15344b" stroke-width="1.5"/>
+<text x="1270.0" y="410" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#15344b" text-anchor="middle">Faculty</text>
+<text x="1122" y="443" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="start">- name: String</text>
+<text x="1122" y="462" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="start">- dean: Employee</text>
+<text x="1122" y="481" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="start">- institutes: List&lt;Institute&gt;</text>
+<rect x="1110" y="630" width="320" height="110" rx="0" fill="white" stroke="#15344b" stroke-width="1.5"/>
+<rect x="1110" y="630" width="320" height="36" rx="0" fill="#e7f2fa" stroke="#15344b" stroke-width="1.5"/>
+<text x="1270.0" y="654" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#15344b" text-anchor="middle">Institute</text>
+<text x="1122" y="687" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="start">- name: String</text>
+<text x="1122" y="706" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="start">- address: String</text>
+<rect x="560" y="386" width="320" height="124" rx="0" fill="white" stroke="#15344b" stroke-width="1.5"/>
+<rect x="560" y="386" width="320" height="36" rx="0" fill="#e7f2fa" stroke="#15344b" stroke-width="1.5"/>
+<text x="720.0" y="410" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#15344b" text-anchor="middle">Employee  {abstract}</text>
+<text x="572" y="443" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="start">- ssNo: int</text>
+<text x="572" y="462" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="start">- name: String</text>
+<text x="572" y="481" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="start">- email: String</text>
+<rect x="310" y="410" width="230" height="60" rx="0" fill="white" stroke="#15344b" stroke-width="1.5"/>
+<rect x="310" y="410" width="230" height="36" rx="0" fill="#e7f2fa" stroke="#15344b" stroke-width="1.5"/>
+<text x="425.0" y="434" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#15344b" text-anchor="middle">AdministrativeEmployee</text>
+<rect x="510" y="630" width="420" height="122" rx="0" fill="white" stroke="#15344b" stroke-width="1.5"/>
+<rect x="510" y="630" width="420" height="36" rx="0" fill="#e7f2fa" stroke="#15344b" stroke-width="1.5"/>
+<text x="720.0" y="654" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#15344b" text-anchor="middle">ResearchAssociate</text>
+<text x="522" y="687" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="start">- fieldOfStudy: String</text>
+<text x="522" y="706" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="start">- institutes: List&lt;Institute&gt;</text>
+<path d="M510 712h420" fill="none" stroke="#15344b" stroke-width="1.5"/>
+<text x="522" y="731" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="start">+ join(Institute institute): void</text>
+<rect x="510" y="870" width="420" height="110" rx="0" fill="white" stroke="#15344b" stroke-width="1.5"/>
+<rect x="510" y="870" width="420" height="36" rx="0" fill="#e7f2fa" stroke="#15344b" stroke-width="1.5"/>
+<text x="720.0" y="894" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#15344b" text-anchor="middle">Lecturer</text>
+<text x="522" y="927" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="start">- courses: List&lt;Course&gt;</text>
+<path d="M510 933h420" fill="none" stroke="#15344b" stroke-width="1.5"/>
+<text x="522" y="952" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="start">+ teach(Course course): void</text>
+<rect x="80" y="64" width="360" height="176" rx="0" fill="white" stroke="#15344b" stroke-width="1.5"/>
+<rect x="80" y="64" width="360" height="36" rx="0" fill="#e7f2fa" stroke="#15344b" stroke-width="1.5"/>
+<text x="260.0" y="88" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#15344b" text-anchor="middle">Project</text>
+<text x="92" y="121" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#15344b" text-anchor="start">- name: String</text>
+<text x="92" y="140" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#15344b" text-anchor="start">- start: LocalDate</text>
+<text x="92" y="159" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#15344b" text-anchor="start">- end: LocalDate</text>
+<text x="92" y="178" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#15344b" text-anchor="start">- participants: List&lt;Participation&gt;</text>
+<path d="M80 184h360" fill="none" stroke="#15344b" stroke-width="1.5"/>
+<text x="92" y="203" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#15344b" text-anchor="start">+ add(ResearchAssociate researcher, int hours): void</text>
+<rect x="80" y="630" width="360" height="110" rx="0" fill="white" stroke="#15344b" stroke-width="1.5"/>
+<rect x="80" y="630" width="360" height="36" rx="0" fill="#e7f2fa" stroke="#15344b" stroke-width="1.5"/>
+<text x="260.0" y="654" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#15344b" text-anchor="middle">Participation</text>
+<text x="92" y="687" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="start">- researcher: ResearchAssociate</text>
+<text x="92" y="706" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="start">- hours: int</text>
+<rect x="80" y="855" width="360" height="125" rx="0" fill="white" stroke="#15344b" stroke-width="1.5"/>
+<rect x="80" y="855" width="360" height="36" rx="0" fill="#e7f2fa" stroke="#15344b" stroke-width="1.5"/>
+<text x="260.0" y="879" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#15344b" text-anchor="middle">Course</text>
+<text x="92" y="912" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="start">- id: int</text>
+<text x="92" y="931" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="start">- name: String</text>
+<text x="92" y="950" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#15344b" text-anchor="start">- weeklyDuration: double</text>
+</svg>

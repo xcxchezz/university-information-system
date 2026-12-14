@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="850" viewBox="0 0 960 850"><title>UC4   Прикрепление научного сотрудника к кафедре</title><defs><marker id="arr" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#15344b"/></marker><marker id="tri" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M1 1L12 6L1 11Z" stroke="#15344b" fill="white"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="32" y="38" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#15344b" text-anchor="start">UC4   Прикрепление научного сотрудника к кафедре</text>
+<circle cx="275" cy="79" r="10" stroke="#15344b" stroke-width="2" fill="#15344b"/>
+<path d="M275 89V109" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="110" y="109" width="330" height="42" rx="14" fill="#e7f2fa" stroke="#15344b" stroke-width="1.5"/>
+<text x="275" y="135" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#15344b" text-anchor="middle">Ввести код сотрудника</text>
+<path d="M275 176L450 212L275 248L100 212Z" fill="none" stroke="#15344b" stroke-width="1.5"/>
+<text x="275" y="217" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#15344b" text-anchor="middle">Код — целое число?</text>
+<path d="M450 212H550" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="500" y="204" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#9a4227" text-anchor="middle">нет</text>
+<rect x="550" y="191" width="320" height="42" rx="14" fill="#ffede6" stroke="#15344b" stroke-width="1.5"/>
+<text x="710" y="217" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#15344b" text-anchor="middle">Ошибка формата кода</text>
+<path d="M870 212H910V747H292" fill="none" stroke="#15344b" stroke-width="1.5"/>
+<text x="295" y="266" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#086957" text-anchor="middle">да</text>
+<path d="M275 337L450 373L275 409L100 373Z" fill="none" stroke="#15344b" stroke-width="1.5"/>
+<text x="275" y="378" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#15344b" text-anchor="middle">Научный сотрудник найден?</text>
+<path d="M450 373H550" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="500" y="365" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#9a4227" text-anchor="middle">нет</text>
+<rect x="550" y="352" width="320" height="42" rx="14" fill="#ffede6" stroke="#15344b" stroke-width="1.5"/>
+<text x="710" y="378" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#15344b" text-anchor="middle">Научный сотрудник не найден</text>
+<path d="M870 373H910V747H292" fill="none" stroke="#15344b" stroke-width="1.5"/>
+<text x="295" y="427" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#086957" text-anchor="middle">да</text>
+<path d="M275 434L450 470L275 506L100 470Z" fill="none" stroke="#15344b" stroke-width="1.5"/>
+<text x="275" y="475" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#15344b" text-anchor="middle">Кафедра найдена?</text>
+<path d="M450 470H550" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="500" y="462" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#9a4227" text-anchor="middle">нет</text>
+<rect x="550" y="449" width="320" height="42" rx="14" fill="#ffede6" stroke="#15344b" stroke-width="1.5"/>
+<text x="710" y="475" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#15344b" text-anchor="middle">Кафедра не найдена</text>
+<path d="M870 470H910V747H292" fill="none" stroke="#15344b" stroke-width="1.5"/>
+<text x="295" y="524" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#086957" text-anchor="middle">да</text>
+<path d="M275 531L450 567L275 603L100 567Z" fill="none" stroke="#15344b" stroke-width="1.5"/>
+<text x="275" y="572" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#15344b" text-anchor="middle">Уже прикреплён?</text>
+<path d="M450 567H550" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#arr)"/>
+<text x="500" y="559" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#9a4227" text-anchor="middle">да</text>
+<rect x="550" y="546" width="320" height="42" rx="14" fill="#ffede6" stroke="#15344b" stroke-width="1.5"/>
+<text x="710" y="572" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#15344b" text-anchor="middle">Сотрудник уже на кафедре</text>
+<path d="M870 567H910V747H292" fill="none" stroke="#15344b" stroke-width="1.5"/>
+<text x="295" y="621" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#086957" text-anchor="middle">нет</text>
+<path d="M275 151V176" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M275 248V271" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M275 313V337" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M275 409V434" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M275 506V531" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M275 603V625" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M275 667V681" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M275 723V731" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M275 763V787" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="110" y="271" width="330" height="42" rx="14" fill="#e7f2fa" stroke="#15344b" stroke-width="1.5"/>
+<text x="275" y="297" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#15344b" text-anchor="middle">Ввести название кафедры</text>
+<rect x="110" y="625" width="330" height="42" rx="14" fill="#e0f5ed" stroke="#15344b" stroke-width="1.5"/>
+<text x="275" y="651" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#15344b" text-anchor="middle">Добавить кафедру сотруднику</text>
+<rect x="110" y="681" width="330" height="42" rx="14" fill="#e0f5ed" stroke="#15344b" stroke-width="1.5"/>
+<text x="275" y="707" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#15344b" text-anchor="middle">Подтвердить прикрепление</text>
+<path d="M275 731L291 747L275 763L259 747Z" fill="none" stroke="#15344b" stroke-width="1.5"/>
+<path d="M340 747H291" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="110" y="787" width="330" height="42" rx="14" fill="#e7f2fa" stroke="#15344b" stroke-width="1.5"/>
+<text x="275" y="813" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#15344b" text-anchor="middle">Показать меню</text>
+<path d="M440 808H495" fill="none" stroke="#15344b" stroke-width="1.5" marker-end="url(#arr)"/>
+<circle cx="510" cy="808" r="14" stroke="#15344b" stroke-width="2" fill="white"/>
+<circle cx="510" cy="808" r="8" stroke="#15344b" stroke-width="2" fill="#15344b"/>
+</svg>
